@@ -1,0 +1,11 @@
+{
+  "name": "fund-tax-check",
+  "version": "0.2.1",
+  "description": "Look up 2025 US mutual fund and ETF state tax exemptions (USGO %, CA/NY/CT 50% rule, muni splits, AMT %) from official issuer PDFs.",
+  "mcpServers": {
+    "fund-tax-check": {
+      "type": "http",
+      "url": "https://fundtaxcheck.com/mcp"
+    }
+  }
+}
