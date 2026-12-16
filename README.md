@@ -4,11 +4,12 @@ Stateless, read-only Remote Streamable HTTP MCP server providing deterministic U
 
 - **Remote MCP Endpoint:** `https://fundtaxcheck.com/mcp` (`POST` JSON-RPC 2.0, `GET -> 405`, no authentication required)
 - **Server Card:** `https://fundtaxcheck.com/.well-known/mcp/server-card.json`
-- **Setup Guide:** `https://fundtaxcheck.com/mcp-guide`
-- **State Tax Guides & 2026 Tracker:** `https://fundtaxcheck.com/guides` | `https://fundtaxcheck.com/2026-tracker`
+- **Setup Guide & Live Curl Examples:** `https://fundtaxcheck.com/mcp-guide`
+- **State Tax Guides, Comparisons & 2026 Tracker:** [Tax Guides](https://fundtaxcheck.com/guides) | [2026 Supplement Tracker](https://fundtaxcheck.com/2026-tracker) | [50% Rule Tax Trap Report](https://fundtaxcheck.com/2026-tax-trap-report) | [MFPco Alternative](https://fundtaxcheck.com/compare/mfpco-alternative)
+- **Flagship 2025 Calculators:** [SPAXX (CA)](https://fundtaxcheck.com/fund/spaxx/california) | [FDLXX (CA)](https://fundtaxcheck.com/fund/fdlxx/california) | [VUSXX (CA)](https://fundtaxcheck.com/fund/vusxx/california) | [SGOV (CA)](https://fundtaxcheck.com/fund/sgov/california) | [BIL (NY)](https://fundtaxcheck.com/fund/bil/new-york) | [VTEB (CA)](https://fundtaxcheck.com/fund/vteb/california) | [All 16 Issuers](https://fundtaxcheck.com/issuers)
 - **Open CC0 2025 Dataset:** `https://github.com/SohaibAli9/fund-tax-check-data`
 - **Commercial 2026 Data Feed & API:** `https://fundtaxcheck.com/data-api`
-- **Website & Zero-Upload 1099 Workpaper:** `https://fundtaxcheck.com`
+- **Website & Zero-Upload 1099-DIV Workpaper:** `https://fundtaxcheck.com` | `https://fundtaxcheck.com/1099-workpaper`
 - **Official MCP Registry Name:** `com.fundtaxcheck/fund-tax-check`
 
 ## Available Read-Only Tools
