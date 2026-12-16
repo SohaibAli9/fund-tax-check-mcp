@@ -1,6 +1,6 @@
 # Fund Tax Check MCP Server (`fundtaxcheck.com`)
 
-Stateless, read-only Remote Streamable HTTP MCP server providing deterministic US mutual fund and ETF state tax data from official 2025 issuer tax supplements across 8 major issuers (Fidelity, Vanguard, Schwab, iShares, SPDR, J.P. Morgan, PIMCO, and Dimensional).
+Stateless, read-only Remote Streamable HTTP MCP server providing deterministic US mutual fund and ETF state tax data from official 2025 issuer tax supplements across 16 major issuers (Fidelity, Vanguard, Schwab, iShares, SPDR, J.P. Morgan, PIMCO, Dimensional, T. Rowe Price, Federated Hermes, Goldman Sachs, Dodge & Cox, Northern Funds, Janus Henderson, DoubleLine, and Columbia Threadneedle; 3,227 verified funds).
 
 - **Remote MCP Endpoint:** `https://fundtaxcheck.com/mcp` (`POST` JSON-RPC 2.0, `GET -> 405`, no authentication required)
 - **Server Card:** `https://fundtaxcheck.com/.well-known/mcp/server-card.json`
@@ -13,9 +13,9 @@ Stateless, read-only Remote Streamable HTTP MCP server providing deterministic U
 
 ## Available Read-Only Tools
 
-1. **`lookup_fund_state_tax`** (`Look Up Fund State Tax`): Look up 2025 US Government Obligations %, CA/NY/CT 50% quarterly asset threshold pass/fail status, municipal bond state-by-state allocations, Federal AMT %, and audited state return form-line references by ticker or 9-character CUSIP. Optionally computes state-exempt dollar amounts.
+1. **`lookup_fund_state_tax`** (`Look Up Fund State Tax`): Look up 2025 US Government Obligations %, CA/NY/CT 50% quarterly asset threshold pass/fail status, municipal bond state-by-state allocations (including Vanguard official Utah reciprocal tables), Form 1116 foreign source income %, Federal AMT %, and audited state return form-line references by ticker or 9-character CUSIP. Optionally computes state-exempt dollar amounts.
 2. **`batch_calculate_1099_state_tax`** (`Batch Calculate 1099 State Tax`): Calculate state-exempt US Government Obligation dividends and municipal bond state add-backs across multiple 1099-DIV positions in one pass (tickers/CUSIPs and dollar totals only, no PII).
-3. **`search_funds`** (`Search Verified Funds`): Search 1,705 verified US mutual funds and ETFs by ticker, CUSIP, issuer, or fund name with explicit `total_matches` and `truncated` pagination metadata.
+3. **`search_funds`** (`Search Verified Funds`): Search 3,227 verified US mutual funds and ETFs by ticker, CUSIP, issuer, or fund name with explicit `total_matches` and `truncated` pagination metadata.
 
 ## Connect in Claude, ChatGPT, Cursor, or Gemini CLI
 
