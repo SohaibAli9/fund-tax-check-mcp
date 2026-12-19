@@ -1,5 +1,7 @@
 # Fund Tax Check MCP Server (`fundtaxcheck.com`)
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/sohaibali9-fund-tax-check-mcp-gt2uz4?v=b23f08c9c9facf424121684b752df7b5)](https://m8ven.ai/mcp/sohaibali9-fund-tax-check-mcp-gt2uz4?s=readme) [![SealKeeper SEAL](https://api.sealkeeper.run/v1/agents/n9hj2MQv4lA98JI3fM-g9ETssNbfTHMbrAHU1zPNvRc/badge.svg)](https://sealkeeper.run/agents/fundtaxcheck.com/fundtaxcheck-com)
+
 Stateless, read-only Remote Streamable HTTP MCP server providing deterministic US mutual fund and ETF state tax data from official 2025 issuer tax supplements across 16 major issuers (Fidelity, Vanguard, Schwab, iShares, SPDR, J.P. Morgan, PIMCO, Dimensional, T. Rowe Price, Federated Hermes, Goldman Sachs, Dodge & Cox, Northern Funds, Janus Henderson, DoubleLine, and Columbia Threadneedle; 3,227 verified funds).
 
 - **Remote MCP Endpoint:** `https://fundtaxcheck.com/mcp` (`POST` JSON-RPC 2.0, `GET -> 405`, no authentication required)
